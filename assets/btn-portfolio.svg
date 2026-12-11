@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="180" height="48" viewBox="0 0 180 48">
+<defs><linearGradient id="g" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="840" y2="0"><stop offset="0" stop-color="#22d3ee"/><stop offset=".45" stop-color="#8b5cf6"/><stop offset="1" stop-color="#f472b6"/></linearGradient>
+<linearGradient id="gb" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#22d3ee"/><stop offset=".45" stop-color="#8b5cf6"/><stop offset="1" stop-color="#f472b6"/></linearGradient></defs>
+<rect x="1" y="1" width="178" height="46" rx="23.0" fill="#eef0ff" stroke="none"/><rect x="1" y="1" width="178" height="46" rx="23.0" fill="url(#gb)" opacity="0"><animate attributeName="opacity" values="0;.0;1;0" keyTimes="0;.6;.8;1" dur="6s" repeatCount="indefinite"/></rect>
+<text x="24" y="30" font-family="Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#05060a">View portfolio ↗</text>
+</svg>
