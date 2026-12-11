@@ -1,4 +1,4 @@
-<a href="https://pooja-patil9172.vercel.app/"><img src="img/hero.svg" width="100%" alt="Pooja Patil — React.js Developer and Sr. WordPress Developer · Pune, India · available for new roles" /></a>
+<a href="https://pooja-patil9172.vercel.app/"><img src="img/banner.svg" width="100%" alt="Pooja Patil — React.js Developer and Sr. WordPress Developer · Pune, India · available for new roles" /></a>
 
 <p align="center">
   <a href="https://pooja-patil9172.vercel.app/"><img src="img/btn-portfolio.svg" height="44" alt="View portfolio" /></a>&nbsp;
