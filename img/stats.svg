@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="840" height="96" viewBox="0 0 840 96">
+<defs><linearGradient id="g" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="840" y2="0"><stop offset="0" stop-color="#22d3ee"/><stop offset=".45" stop-color="#8b5cf6"/><stop offset="1" stop-color="#f472b6"/></linearGradient>
+<linearGradient id="gb" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#22d3ee"/><stop offset=".45" stop-color="#8b5cf6"/><stop offset="1" stop-color="#f472b6"/></linearGradient></defs>
+<line x1="0" y1="1" x2="196" y2="1" stroke="#262c40" stroke-width="1.5"/>
+<text x="0" y="58" font-family="Arial Black, Segoe UI Black, Segoe UI, Helvetica, Arial, sans-serif" font-size="40" font-weight="900" letter-spacing="-1.5" fill="#eef0ff">5<tspan fill="url(#g)">+</tspan></text>
+<text x="0" y="84" font-family="Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" fill="#9095ad">Years building for the web</text><line x1="210" y1="1" x2="406" y2="1" stroke="#262c40" stroke-width="1.5"/>
+<text x="210" y="58" font-family="Arial Black, Segoe UI Black, Segoe UI, Helvetica, Arial, sans-serif" font-size="40" font-weight="900" letter-spacing="-1.5" fill="#eef0ff">280<tspan fill="url(#g)">+</tspan></text>
+<text x="210" y="84" font-family="Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" fill="#9095ad">Live client websites</text><line x1="420" y1="1" x2="616" y2="1" stroke="#262c40" stroke-width="1.5"/>
+<text x="420" y="58" font-family="Arial Black, Segoe UI Black, Segoe UI, Helvetica, Arial, sans-serif" font-size="40" font-weight="900" letter-spacing="-1.5" fill="#eef0ff">11<tspan fill="url(#g)"></tspan></text>
+<text x="420" y="84" font-family="Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" fill="#9095ad">WordPress.org badges</text><line x1="630" y1="1" x2="826" y2="1" stroke="#262c40" stroke-width="1.5"/>
+<text x="630" y="58" font-family="Arial Black, Segoe UI Black, Segoe UI, Helvetica, Arial, sans-serif" font-size="40" font-weight="900" letter-spacing="-1.5" fill="#eef0ff">4<tspan fill="url(#g)"></tspan></text>
+<text x="630" y="84" font-family="Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" fill="#9095ad">WP core releases credited</text>
+</svg>
