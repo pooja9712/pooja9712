@@ -1,132 +1,104 @@
-<a href="https://pooja-patil9172.vercel.app/">
-  <img src="https://pooja-patil9172.vercel.app/og-image.png" alt="Pooja Patil — React.js Developer and Sr. WordPress Developer" width="100%" />
-</a>
+<a href="https://pooja-patil9172.vercel.app/"><img src="assets/hero.svg" alt="Pooja Patil — React.js Developer and Sr. WordPress Developer · Pune, India · open to work" width="100%" /></a>
 
 <p align="center">
-  <a href="https://pooja-patil9172.vercel.app/">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=2600&pause=900&color=22D3EE&center=true&vCenter=true&width=620&lines=React.js+Developer;Sr.+WordPress+Developer;WordPress+Core+Contributor+(6.5+%E2%80%93+6.8);Published+Plugin+Author" alt="React.js Developer · Sr. WordPress Developer · WordPress Core Contributor · Plugin Author" />
-  </a>
+  <a href="https://pooja-patil9172.vercel.app/"><img src="https://img.shields.io/badge/PORTFOLIO-pooja--patil9172.vercel.app-8b5cf6?style=for-the-badge&logo=vercel&logoColor=white&labelColor=1d2233" alt="Portfolio" /></a>
+  <a href="https://www.linkedin.com/in/poojapattil"><img src="https://img.shields.io/badge/LINKEDIN-connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=1d2233" alt="LinkedIn" /></a>
+  <a href="mailto:poojapatil98.pp@gmail.com"><img src="https://img.shields.io/badge/EMAIL-say_hi-f472b6?style=for-the-badge&logo=gmail&logoColor=white&labelColor=1d2233" alt="Email" /></a>
+  <a href="https://profiles.wordpress.org/pooja9712/"><img src="https://img.shields.io/badge/WORDPRESS.ORG-pooja9712-21759B?style=for-the-badge&logo=wordpress&logoColor=white&labelColor=1d2233" alt="WordPress.org" /></a>
+  <a href="https://pooja-patil9172.vercel.app/docs/pooja-patil-resume.pdf"><img src="https://img.shields.io/badge/RÉSUMÉ-pdf-22d3ee?style=for-the-badge&logo=readdotcv&logoColor=white&labelColor=1d2233" alt="Résumé PDF" /></a>
 </p>
 
 <p align="center">
-  <a href="https://pooja-patil9172.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-pooja--patil9172.vercel.app-8b5cf6?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
-  <a href="https://www.linkedin.com/in/poojapattil"><img src="https://img.shields.io/badge/LinkedIn-poojapattil-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="https://profiles.wordpress.org/pooja9712/"><img src="https://img.shields.io/badge/WordPress.org-pooja9712-21759B?style=for-the-badge&logo=wordpress&logoColor=white" alt="WordPress.org" /></a>
-  <a href="mailto:poojapatil98.pp@gmail.com"><img src="https://img.shields.io/badge/Email-poojapatil98.pp%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  ⚡ <a href="#-impact">Impact</a> &nbsp;·&nbsp;
+  🧭 <a href="#-experience">Experience</a> &nbsp;·&nbsp;
+  🛠️ <a href="#%EF%B8%8F-tech-stack">Stack</a> &nbsp;·&nbsp;
+  📌 <a href="#-featured-work">Work</a> &nbsp;·&nbsp;
+  🌍 <a href="#-open-source">Open source</a> &nbsp;·&nbsp;
+  📫 <a href="#-contact">Contact</a>
 </p>
 
----
+> [!TIP]
+> **Open to work:** React.js and front-end roles. The fastest way to reach me is [email](mailto:poojapatil98.pp@gmail.com).
 
-## 👋 Hi, I’m Pooja
+I’m a **Senior WordPress Developer turned React.js Developer**, based in Pune, India. For **5+ years** I’ve built websites for clients in **India, Germany and the US**, and I’ve handled the client conversations myself, from the first brief to launch. I care about websites that are **fast, easy to scale and easy to maintain**.
 
-Senior WordPress Developer turned **React.js Developer**, based in **Pune, India** 🇮🇳.
+Along the way I became an active member of the **WordPress open-source community**: a credited contributor to WordPress core, a published plugin author, and a translation editor for Hindi and Gujarati.
 
-For **5+ years** I’ve built websites for clients in **India, Germany and the US**, and I’ve handled client communication myself, from requirements gathering to launch. I care about websites that are **fast, SEO-friendly, scalable and easy to maintain**.
+<img src="assets/divider.svg" width="100%" alt="" />
 
-- 🔭 Currently: **React.js Developer** at **Webexa Technologies LLP**
-- 🌍 Active member of the **WordPress open-source community**: core contributor, plugin author and translation editor
-- 🎓 **MCA**, Uka Tarsadia University · **Meta**-certified in Front-End Development
-- 🟢 **Open to new roles**: React / front-end positions
+## ⚡ Impact
 
-<table>
-  <tr>
-    <td align="center"><h2>5+</h2>Years building for the web</td>
-    <td align="center"><h2>280+</h2>Live client websites</td>
-    <td align="center"><h2>11</h2>WordPress.org badges</td>
-    <td align="center"><h2>4</h2>WordPress core releases credited</td>
-  </tr>
-</table>
+<img src="assets/stats.svg" width="100%" alt="5+ years building for the web · 280+ live client websites · 11 WordPress.org badges · 4 WordPress core releases credited" />
 
----
+<img src="assets/divider.svg" width="100%" alt="" />
 
-## 🧰 Tech stack
+## 🧭 Experience
 
-<p>
-  <img src="https://skillicons.dev/icons?i=react,js,html,css,bootstrap,git,github,vercel,wordpress,php,mysql,vscode&perline=12" alt="React, JavaScript, HTML, CSS, Bootstrap, Git, GitHub, Vercel, WordPress, PHP, MySQL, VS Code" />
-</p>
+<img src="assets/timeline.svg" width="100%" alt="Artoon Solutions (2020–2023) → Narola Infotech (2023–2026) → Webexa Technologies (2026–present)" />
 
-| Area | Skills |
-|---|---|
-| ⚛️ **Front-end** | React.js · JavaScript · HTML5 · CSS3 · Responsive Design · Bootstrap · Git & GitHub |
-| 🧩 **WordPress** | Theme Development · Plugin Development · Gutenberg Block Patterns · ACF · REST API · WooCommerce · Multisite · LearnPress · BuddyPress · Contact Form Plugins |
-| 🔌 **Integrations & growth** | Payment Gateways · Pipedrive Integration · API Integrations · SEO Optimization · Page Speed Optimization · Google Analytics · Google Search Console |
-| 🧱 **Page builders** | Elementor · WPBakery · Divi · Avia (Enfold) · Thrive · Beaver Builder · Oxygen |
-
----
-
-## 💼 Experience
-
-| Role | Company | Period |
-|---|---|---|
-| **React.js Developer** | Webexa Technologies LLP · Pune | Jan 2026 — Present |
-| **Senior WordPress Developer** | Narola Infotech LLP | Dec 2023 — Jan 2026 |
-| **WordPress Developer** | Artoon Solutions Pvt. Ltd. | Oct 2020 — Dec 2023 |
+<sub>▾ Click a role for the full story.</sub>
 
 <details>
-<summary><b>What I did in each role</b></summary>
+<summary><b>Webexa Technologies LLP</b> · React.js Developer · <i>Jan 2026 – Present</i></summary>
+<br />
 
-**Webexa Technologies: React.js Developer**
 - Building responsive, component-based React interfaces for client and product websites.
 - Published the “Webexa AI Comment Moderation and Replies” plugin on WordPress.org.
 - Bridging WordPress and modern JavaScript, bringing CMS experience into React projects.
 
-**Narola Infotech: Senior WordPress Developer**
+`React.js` `JavaScript` `Vercel` `WordPress Plugins`
+</details>
+
+<details>
+<summary><b>Narola Infotech LLP</b> · Senior WordPress Developer · <i>Dec 2023 – Jan 2026</i></summary>
+<br />
+
 - Delivered many client projects built with Elementor, LearnPress, ACF, BuddyPress and custom LMS features.
 - Owned client communication: daily work updates, requirement calls and query resolution via email and phone.
 - Handled custom theme & plugin customizations, performance tuning and launch support.
 
-**Artoon Solutions: WordPress Developer**
+`Elementor` `LearnPress` `BuddyPress` `ACF` `LMS`
+</details>
+
+<details>
+<summary><b>Artoon Solutions Pvt. Ltd.</b> · WordPress Developer · <i>Oct 2020 – Dec 2023</i></summary>
+<br />
+
 - Built and maintained client websites using Elementor, ACF and the Avia (Enfold) builder.
 - Integrated Pipedrive CRM to automate lead capture from website forms.
 - Worked across WooCommerce, payment gateways, SEO and page-speed optimization.
 
+`Elementor` `ACF` `Pipedrive Integration` `Avia` `WooCommerce`
 </details>
 
----
+<img src="assets/divider.svg" width="100%" alt="" />
 
-## 🚀 Featured work
+## 🛠️ Tech stack
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://11cowork.webexa.ai/"><img src="https://pooja-patil9172.vercel.app/projects/11cowork.jpg" alt="11Cowork website screenshot" /></a>
-      <h3><a href="https://11cowork.webexa.ai/">11Cowork: Coworking Spaces in Pune</a></h3>
-      A conversion-focused site for a premium coworking brand with five locations across Pune: location cards, pricing plans, testimonials and a lead-capture enquiry form.
-      <br /><br />
-      <code>React.js</code> <code>JavaScript</code> <code>CSS3</code> <code>Responsive</code>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://dhruvi-jain-react-pooja-73c6.vercel.app/"><img src="https://pooja-patil9172.vercel.app/projects/dhruvi-jain.jpg" alt="Dt. Dhruvi Jain website screenshot" /></a>
-      <h3><a href="https://dhruvi-jain-react-pooja-73c6.vercel.app/">Dt. Dhruvi Jain: Clinical Dietitian</a></h3>
-      A warm website for a Mumbai dietitian with 3 interactive health calculators, diet programs, a “Your Journey With Me” process and a consultation booking form.
-      <br /><br />
-      <code>React.js</code> <code>JavaScript</code> <code>CSS3</code> <code>Vercel</code>
-    </td>
-  </tr>
-</table>
+<img src="assets/stack.svg" width="100%" alt="Front-End: React.js, JavaScript, HTML5, CSS3, Responsive Design, Bootstrap, Git & GitHub · WordPress: themes, plugins, Gutenberg, ACF, REST API, WooCommerce, Multisite, LearnPress, BuddyPress · Integrations: payments, Pipedrive, APIs, SEO, page speed, Analytics, Search Console · Page builders: Elementor, WPBakery, Divi, Avia, Thrive, Beaver Builder, Oxygen" />
 
-### 🔌 WordPress plugin
+<img src="assets/divider.svg" width="100%" alt="" />
 
-<a href="https://wordpress.org/plugins/webexa-ai-comment-moderation-replies/"><img src="https://pooja-patil9172.vercel.app/wordpress/webexa-ai-banner.png" alt="Webexa AI Comment Moderation and Replies plugin banner" width="100%" /></a>
+## 📌 Featured work
 
-**[Webexa AI Comment Moderation and Replies](https://wordpress.org/plugins/webexa-ai-comment-moderation-replies/)**: an AI plugin that reads every new comment and product review, sorts it, and replies on the site owner’s behalf.
+<p>
+  <a href="https://11cowork.webexa.ai/"><img src="assets/project-11cowork.svg" width="49%" alt="11Cowork — coworking spaces in Pune (React.js)" /></a>
+  <a href="https://dhruvi-jain-react-pooja-73c6.vercel.app/"><img src="assets/project-dhruvi.svg" width="49%" alt="Dt. Dhruvi Jain — clinical dietitian website (React.js)" /></a>
+  <a href="https://wordpress.org/plugins/webexa-ai-comment-moderation-replies/"><img src="assets/project-plugin.svg" width="49%" alt="Webexa AI Comment Moderation and Replies — WordPress plugin" /></a>
+  <a href="https://pooja-patil9172.vercel.app/"><img src="assets/project-portfolio.svg" width="49%" alt="Portfolio — 280 Worlds (React, Three.js, GSAP)" /></a>
+</p>
 
-- Sorts every comment as Positive, Question, Negative or Spam
-- Automatic replies driven by your own Reply Rules
-- Moves spam out of the way before anyone sees it
-- Works with WooCommerce product reviews
-- One-click “AI Suggestion” when you reply by hand
+<sub>Click a card to open it. Client and employer code is private, so it isn’t on GitHub.</sub>
 
----
+<img src="assets/divider.svg" width="100%" alt="" />
 
-## 🌍 Open source: WordPress
+## 🌍 Open source
 
-- 🏅 **Credited core contributor** to WordPress **6.5 · 6.6 · 6.7 · 6.8**
-- ✍️ **Translation editor**: BuddyPress (Hindi), evolve theme (Gujarati), RY City Select for WooCommerce (Gujarati)
-- 👥 Teams: Polyglots, Themes, Photos · Member since June 2022
+<a href="https://profiles.wordpress.org/pooja9712/"><img src="assets/opensource.svg" width="100%" alt="Credited WordPress core contributor for 6.5, 6.6, 6.7 and 6.8 · 11 WordPress.org badges · 12 photos · translation editor for Hindi and Gujarati · 1 published plugin" /></a>
 
 <details>
-<summary><b>11 WordPress.org badges</b></summary>
+<summary><b>All 11 WordPress.org badges</b></summary>
+<br />
 
 | Group | Badge | Year |
 |---|---|---|
@@ -142,20 +114,27 @@ For **5+ years** I’ve built websites for clients in **India, Germany and the U
 | Polyglots | Translation Contributor | 2023 |
 | Polyglots | Translation Editor | 2024 |
 
+**Translation editor for:** BuddyPress (Hindi) · evolve theme (Gujarati) · RY City Select for WooCommerce (Gujarati)
 </details>
 
----
+<img src="assets/divider.svg" width="100%" alt="" />
 
 ## 🎓 Education & certification
 
-- **Master of Computer Applications (MCA)**, Uka Tarsadia University · 2018 — 2020
-- **Bachelor of Computer Applications (BCA)**, Veer Narmad South Gujarat University · 2015 — 2018
-- 📜 **Introduction to Front-End Development**, Meta (Coursera) · Nov 2026 · [Verify credential](https://coursera.org/verify/N9QBRLCGJKGG)
+| | |
+|---|---|
+| 🎓 **Master of Computer Applications (MCA)** | Uka Tarsadia University · 2018 – 2020 |
+| 🎓 **Bachelor of Computer Applications (BCA)** | Veer Narmad South Gujarat University · 2015 – 2018 |
+| 📜 **Introduction to Front-End Development**, Meta | Coursera · Nov 2026 · [Verify credential ↗](https://coursera.org/verify/N9QBRLCGJKGG) |
 
----
+<img src="assets/divider.svg" width="100%" alt="" />
 
-## 📫 Let’s talk
+## 📫 Contact
 
-Have a role or a project? I’d love to hear about it.
+Have a role or a project? **Let’s talk.**
 
-**[🌐 Portfolio](https://pooja-patil9172.vercel.app/)** · **[💼 LinkedIn](https://www.linkedin.com/in/poojapattil)** · **[✉️ poojapatil98.pp@gmail.com](mailto:poojapatil98.pp@gmail.com)** · **[📄 Résumé](https://pooja-patil9172.vercel.app/docs/pooja-patil-resume.pdf)**
+<p>
+  <a href="mailto:poojapatil98.pp@gmail.com"><img src="https://img.shields.io/badge/poojapatil98.pp@gmail.com-f472b6?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://www.linkedin.com/in/poojapattil"><img src="https://img.shields.io/badge/LinkedIn-poojapattil-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://pooja-patil9172.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-pooja--patil9172.vercel.app-8b5cf6?style=flat-square&logo=vercel&logoColor=white" alt="Portfolio" /></a>
+</p>
