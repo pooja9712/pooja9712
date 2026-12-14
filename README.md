@@ -60,7 +60,7 @@ Along the way I became an active member of the **WordPress open-source community
 <img src="img/head-04.svg" width="100%" alt="04 · Selected work — live sites, a plugin, a 3D portfolio." />
 
 <p align="center">
-  <a href="https://11cowork.webexa.ai/"><img src="img/project-11cowork.svg" width="49%" alt="11Cowork — coworking website in Pune (React.js)" /></a>
+  <a href="https://11cowork.com/"><img src="img/work-11cowork.svg" width="49%" alt="11Cowork — coworking website in Pune (React.js)" /></a>
   <a href="https://dhruvi-jain-react-pooja-73c6.vercel.app/"><img src="img/project-dhruvi.svg" width="49%" alt="Dt. Dhruvi Jain — dietitian website (React.js)" /></a>
   <a href="https://wordpress.org/plugins/webexa-ai-comment-moderation-replies/"><img src="img/project-plugin.svg" width="49%" alt="Webexa AI Comment Moderation — WordPress plugin" /></a>
   <a href="https://pooja-patil9172.vercel.app/"><img src="img/project-portfolio.svg" width="49%" alt="3D portfolio — React, Three.js, GSAP" /></a>
